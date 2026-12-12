@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="44" viewBox="0 0 248 44" role="img" aria-labelledby="title">
+  <title id="title">下载 Windows 便携版 v1.3.3</title>
+  <rect width="248" height="44" rx="9" fill="#1b5bd0"/>
+  <path d="M27 13v12m-5-5 5 5 5-5m-13 6v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" text-anchor="middle" fill="#fff">
+    <text x="112" y="27.5" font-size="15" font-weight="600">下载 Windows 便携版</text>
+    <path stroke="#92b4f6" stroke-width="1" d="M190 14v16"/>
+    <text x="217" y="26.8" font-size="13.5" font-weight="500">v1.3.3</text>
+  </g>
+</svg>
